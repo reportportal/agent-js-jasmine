@@ -5,3 +5,8 @@ node_modules
 coverage
 coverage.lcov
 *.log
+
+# Personal AI-tool setup stays local: everyone keeps their own .claude/ folder.
+# The shared, tracked guide is AGENTS.md.
+CLAUDE.local.md
+.claude/
